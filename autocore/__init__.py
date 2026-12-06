@@ -1,0 +1,1 @@
+"""AutoCore infotainment application."""

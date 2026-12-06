@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+PATH="$HOME/.local/bin:$PATH"
+export PATH
+node=$(command -v node)
+exec /usr/bin/python3 -m yt_dlp --ignore-config --js-runtimes "node:$node" "$@"

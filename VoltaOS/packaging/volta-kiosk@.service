@@ -1,0 +1,23 @@
+[Unit]
+Description=VoltaOS on the Raspberry Pi display as %I
+After=systemd-user-sessions.service getty@tty1.service
+Conflicts=getty@tty1.service
+ConditionPathExists=/dev/tty1
+
+[Service]
+Type=simple
+User=%i
+WorkingDirectory=/home/%i/volta-autocore
+PAMName=login
+TTYPath=/dev/tty1
+StandardInput=tty
+StandardOutput=journal
+StandardError=journal
+TTYReset=yes
+TTYVHangup=yes
+Restart=on-failure
+RestartSec=3
+ExecStart=/bin/sh /home/%i/volta-autocore/scripts/pi4-kiosk.sh
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.autocore-runtime/
+.autocore-setup/deploy_ed25519*
+.autocore-setup/deploy-auth-result.txt
+
+/.autocore-setup/
+/.volta-pi/
+/.visualizations/
+/report-*/
+node_modules/
+*.pyc

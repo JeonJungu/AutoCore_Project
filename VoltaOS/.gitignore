@@ -1,0 +1,39 @@
+# Build output and local data
+build/
+_archivio/
+__pycache__/
+*.pyc
+*.bak*
+*.orig
+venv/
+data/
+sc_downloader/
+
+# SECRETS: never publish
+token.json
+credentials.json
+*.key
+.env
+# real API keys (template: keys.env.example)
+keys.env
+chiavi.env
+# cache folder (old location of the Spotify token; it now lives in ~/.config/volta/)
+.cache
+
+# Qt Creator / IDE
+.qtcreator/
+CMakeLists.txt.user*
+*.user
+
+# Compiled binaries (gamescope_seat_compat.so is rebuilt from the .c file)
+*.so
+*.o
+# Prebuilt MapLibre (third_party/maplibre): the .so files in there must stay in the repo
+!third_party/maplibre/**/*.so*
+
+# Packaged builds and personal screenshots
+*.AppImage
+Screenshot*.png
+
+# Too large for GitHub (>100 MB)
+assets/toybox/romance.mp4

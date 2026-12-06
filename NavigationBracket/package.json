@@ -1,0 +1,12 @@
+{
+  "name": "navigation-bracket",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "replicad": "1.2.1",
+    "replicad-opencascadejs": "1.2.1"
+  }
+}
